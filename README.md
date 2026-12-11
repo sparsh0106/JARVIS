@@ -166,3 +166,9 @@ python run_jarvis.py --demo
 3. **Late Interaction / Bi-Encoder Distillation**: Replace pairwise Cross-Encoder reranking with a distilled bi-encoder or ColBERT-style late interaction to achieve high precision without incurring a 100 ms per-query latency penalty.
 4. **Embodied Robotics Bridge**: Implement a native ROS 2 node wrapper allowing JARVIS to monitor sensor topics, dispatch waypoint navigation goals, and inspect robot telemetry through capability tools.
 5. **Paged KV-Cache Management**: Adopt block-based memory paging across parallel user sessions to prevent memory fragmentation during extended dialogues.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
